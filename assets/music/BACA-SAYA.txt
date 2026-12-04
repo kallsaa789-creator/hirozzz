@@ -1,0 +1,3 @@
+Taruh file lagu (.mp3, .m4a, .ogg, .wav) di folder ini untuk dipakai sebagai musik latar.
+Cara lain: unggah lewat Admin > Pengaturan Tampilan > Musik latar.
+Gunakan musik yang Anda punya haknya.
